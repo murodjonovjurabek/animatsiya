@@ -1,0 +1,39 @@
+body{
+display: flex;
+justify-self: center;
+align-items: center;
+height: 100vh;
+}
+.box{
+    width: 600px;
+    height: 600px;
+    background:wheat;
+    padding: 20px;
+}
+.item{
+    width: 100px;
+    height: 100px;
+    background: red;
+animation-name: dark;
+animation-duration: 5s;
+animation-iteration-count: infinite;
+animation-timing-function: linear;
+animation-direction: alternate;
+animation-delay: 0.1s;
+
+}
+ @keyframes dark {
+          0%   { 
+            transform: translate(0, 0px); 
+        background: black;}  
+      25%  {
+         transform: translate(0, 500px);
+         background: yellow;}   
+      50%  {
+         transform: translate(500px, 500px);
+         background: blue;}  
+      75%  {
+         transform: translate(500px, 0); 
+         background: green;}  
+
+    }
